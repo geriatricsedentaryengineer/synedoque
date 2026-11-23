@@ -75,7 +75,7 @@ Hover over any tile and it tells you which image it is, such as *maple tree, CIF
 
 <!-- FIGURE -->
 ![](docs/images/error.jpg)
-*The Error view. Darker cells are where the library ran out of good answers.* <!-- TODO: describe what your run shows, likely saturated colours and deep shadows. -->
+*The Error view. Darker cells are where the library ran out of good answers.* 
 
 ---
 
