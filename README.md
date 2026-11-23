@@ -1,9 +1,4 @@
-<h1 align="center">Synédoque</h1>
-
-<p align="center">
-  Two studies in rebuilding a photo out of other small things.<br>
-  <b>Mosaic</b>: thousands of tiny CIFAR-100 pictures. <b>Calligram</b>: one continuous sentence.
-</p>
+# Synédoque
 
 ## What it does
 
@@ -18,6 +13,8 @@ You need [Node.js](https://nodejs.org) 20+ and Python 3 with `numpy` and `pillow
 ```sh
 npm install
 pip install numpy pillow
+
+# source ~/.venv/bin/activate
 
 # One time: download CIFAR-100 and pack the tile library into public/cifar
 npm run atlas                     # 200 images per class = 20,000 tiles (~17 MB)
@@ -63,7 +60,7 @@ src/calligram/render.ts        canvas, SVG, tone score
 
 ## Credits
 
-The UI language is adapted from [impasto](https://github.com/donghaxkim/impasto) (MIT). The tile images are [CIFAR-100](https://www.cs.toronto.edu/~kriz/cifar.html) (Krizhevsky, 2009). Streamline placement follows Jobard & Lefer, *Creating Evenly-Spaced Streamlines of Arbitrary Density* (1997).
+The tile images are [CIFAR-100](https://www.cs.toronto.edu/~kriz/cifar.html) (Krizhevsky, 2009). Streamline placement follows Jobard & Lefer, *Creating Evenly-Spaced Streamlines of Arbitrary Density* (1997).
 
 ## License
 
