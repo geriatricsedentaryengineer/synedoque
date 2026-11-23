@@ -1,4 +1,10 @@
-# Synédoque
+<h1 align="center">Synédoque</h1>
+
+<p align="center">
+  <img src="demo/photomosaic.png" width="300" height="200" alt="First image">
+  <img src="demo/calligram.png" width="300" height="200" alt="Second image">
+</p>
+
 
 ## What it does
 
