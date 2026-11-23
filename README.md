@@ -6,11 +6,6 @@
 </p>
 
 
-<p align="center">
-  <img src="demo/mosaic-mona-72x107.png" alt="First image">
-  <img src="demo/calligram-mona.png" alt="Second image">
-</p>
-
 
 ## What it does
 
@@ -69,6 +64,14 @@ src/calligram/streamlines.ts   flow / rows / spiral line layout
 src/calligram/typeset.ts       glyph ink measurement and tone-matched sizing
 src/calligram/render.ts        canvas, SVG, tone score
 ```
+
+## Demo
+
+<p align="center">
+  <img src="demo/mosaic-mona-72x107.png" alt="First image">
+  <img src="demo/calligram-mona.png" alt="Second image">
+</p>
+
 
 ## Credits
 
