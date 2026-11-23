@@ -1,0 +1,18 @@
+{
+  "name": "Synédoque",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Two studies in rebuilding a photo out of other things: a CIFAR-100 photomosaic and a tone-matched calligram.",
+  "scripts": {
+    "atlas": "python3 scripts/build_cifar_atlas.py",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12"
+  }
+}
