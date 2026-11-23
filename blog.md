@@ -154,5 +154,3 @@ Kass and Witkin
 
 **Photomosaics**
 Silvers and Hawley
-
-UI adapted from [impasto](https://github.com/donghaxkim/impasto).
