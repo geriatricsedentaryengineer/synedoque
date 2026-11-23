@@ -6,6 +6,12 @@
 </p>
 
 
+<p align="center">
+  <img src="demo/mosaic-mona-72x107.png" alt="First image">
+  <img src="demo/calligram-mona.png" alt="Second image">
+</p>
+
+
 ## What it does
 
 - **Mosaic.** Rebuilds your photo from real 32×32 CIFAR-100 images, by default with no image used twice. Zoom in and every tile is a recognisable picture. Hover a tile and it tells you which one it is ("maple tree · train #31,204").
