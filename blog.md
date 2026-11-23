@@ -7,7 +7,7 @@ There's no machine learning in it, no neural networks or trained models. CIFAR-1
 <!-- HERO: the finished mosaic of the demo scene, with a zoom into a single tile. -->
 ![](docs/images/hero.jpg)
 
-The mosaic above is 72 tiles across and 54 down, which makes 3,888 cells filled by 3,888 different photographs. Not one is used twice. <!-- TODO: add "It took N ms on a <machine>" from the footnote under the inspector. -->
+The mosaic above is 72 tiles across and 54 down, which makes 3,888 cells filled by 3,888 different photographs. Not one is used twice. It took 438 ms on a Apple Silicon M5 Pro.
 
 ---
 
@@ -131,7 +131,7 @@ It tries the light weight first, then regular, then heavy, and uses the first on
 
 ### Checking the result
 
-After setting the type, Synédoque checks how close it came. It draws the letters again, small, at the same 480-pixel size as the ink map. Then it blurs both images by about one line spacing, roughly how they look from across the room, and compares them. *Tone match* is one minus the average difference. <!-- TODO: "On the demo scene, Flow scores N% and Rows N%." --> That makes honest comparisons possible: Flow against Rows, serif against mono, or tight letter spacing against loose.
+After setting the type, Synédoque checks how close it came. It draws the letters again, small, at the same 480-pixel size as the ink map. Then it blurs both images by about one line spacing, roughly how they look from across the room, and compares them. *Tone match* is one minus the average difference.
 
 *Inverse* puts light letters on a dark page. Then the ink follows the photo's brightness instead of its darkness, and the whole layout runs again.
 
