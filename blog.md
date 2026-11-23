@@ -5,7 +5,7 @@ Synédoque takes a photo and rebuilds it out of other, smaller things, in two di
 There's no machine learning in it, no neural networks or trained models. CIFAR-100 is a machine learning dataset, but here it's just a box of tiny pictures. Every decision comes from a deterministic algorithm, so the same photo and settings always give exactly the same mosaic. The calligram is the same, with one exception: it measures whichever fonts your computer has, so the letters can look slightly different from one machine to another.
 
 <!-- HERO: the finished mosaic of the demo scene, with a zoom into a single tile. -->
-![](docs/images/hero.jpg)
+![](images/hero.png)
 
 The mosaic above is 72 tiles across and 54 down, which makes 3,888 cells filled by 3,888 different photographs. Not one is used twice. It took 438 ms on a Apple Silicon M5 Pro.
 
@@ -28,7 +28,7 @@ So a cell isn't just "blue". It's dark at the top, bright in the bottom-left cor
 Colours are averaged in linear light, meaning the actual amount of light, not the 0–255 numbers stored in the file. Those numbers are bunched up toward the dark end to suit how eyes work, so averaging them directly gives a result that's slightly too dark. When you step back from a mosaic, your eye blends real light. Once averaged, each colour is converted to CIELAB, a colour space where the distance between two colours roughly matches how different they look to you.
 
 <!-- FIGURE -->
-![](docs/images/target.jpg)
+![](images/target.png)
 *What the mosaic is trying to match. Each cell, split into its 4 × 4 grid of average colours.*
 
 None of this involves recognising what's in the picture. It only ever looks at colour, so a face and a mountain get exactly the same treatment.
@@ -68,13 +68,16 @@ Tiles are copied in at full resolution, 32 × 32 pixels each, so zooming into th
 There are two optional finishing touches. *Colour correction* shifts each tile's overall colour part of the way toward its cell's, in linear light. It's set to 20% by default, which is enough to smooth over the worst mismatches without washing out the tiles. *Photo overlay* fades the original photo over the top. Plenty of mosaic generators lean on it heavily. Here it's off by default and its slider is labelled *cheat*.
 
 <!-- FIGURE -->
-![](docs/images/hover.jpg)
+![](images/hover.png)
 *Every tile can tell you what it is.*
 
-Hover over any tile and it tells you which image it is, such as *maple tree, CIFAR-100 train #31,204*, whether it was flipped, and how far its colour was from the cell's. The colour error is measured in ΔE, the standard distance in CIELAB, averaged over the sixteen blocks before any colour correction. A *Made of* list shows which of the hundred classes the picture is really built from. <!-- TODO: e.g. "The demo scene turns out to be mostly sea, cloud and plain." -->
+Hover over any tile and it tells you which image it is, such as *maple tree, CIFAR-100 train #31,204*, whether it was flipped, and how far its colour was from the cell's. The colour error is measured in ΔE, the standard distance in CIELAB, averaged over the sixteen blocks before any colour correction. A *Made of* list shows which of the hundred classes the picture is really built from. 
+
+![](images/madeof.png)
+
 
 <!-- FIGURE -->
-![](docs/images/error.jpg)
+![](images/error.png)
 *The Error view. Darker cells are where the library ran out of good answers.* 
 
 ---
@@ -104,7 +107,7 @@ $$
 So before a single letter is placed, the lines alone already sketch the picture. Each line is then turned so it reads left to right, or top to bottom where it's steep. The lines are put in reading order, top to bottom and then left to right, so the sentence moves down the page roughly the way you'd read it.
 
 <!-- FIGURE -->
-![](docs/images/lines.jpg)
+![](images/lines.png)
 *The Lines view: the paths the text runs along, before any letters are placed.*
 
 There are two simpler layouts as well. *Rows* is an ordinary page of straight lines, where only the size and weight of the letters carry the picture. *Spiral* is one line spiralling out from the centre, read clockwise, with the tops of the letters facing outward.
@@ -126,7 +129,7 @@ $$
 It tries the light weight first, then regular, then heavy, and uses the first one whose letter still fits on its line. That keeps letters as large and readable as possible. Where even the heavy weight can't put down enough ink, as in the darkest shadows, it uses heavy type at full size. Where the letter would be smaller than about a sixth of the line spacing, it would be too small to read, so Synédoque leaves a little blank paper and tries the same letter again a bit further along. The highlights are white paper, and the sentence is never skipped, only spaced out.
 
 <!-- FIGURE -->
-![](docs/images/closeup.jpg)
+![](images/closeup.png)
 *A close-up. The letters grow and get heavier as the photo gets darker.*
 
 ### Checking the result
